@@ -4,7 +4,7 @@
 <style>
 .rb{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:grid;gap:20px;font-variant-numeric:tabular-nums}
 .rb-h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0;text-wrap:balance}
-.rb-lead{margin:8px 0 0;max-width:72ch;line-height:1.55;color:var(--color-fg-muted)}
+.rb-lead{margin:8px 0 0;line-height:1.55;color:var(--color-fg-muted)}
 .rb-lead b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
 .rb-tabs{display:flex;flex-wrap:wrap;gap:4px 22px;border-bottom:1px solid var(--color-border-line)}
 .rb-tab{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 0;font:inherit;color:var(--color-fg-muted);cursor:pointer}
@@ -29,12 +29,12 @@
 .rb-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:12px;line-height:1.5;opacity:0;white-space:nowrap;z-index:2}
 .rb-key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:8px}
 .rb-key i{display:inline-block;width:18px;height:0;border-top:2.5px solid;vertical-align:middle;margin-right:6px}
-.rb-note{border-left:3px solid var(--color-warn);padding:2px 0 2px 14px;line-height:1.55;margin:0;max-width:78ch}
+.rb-note{border-left:3px solid var(--color-warn);padding:2px 0 2px 14px;line-height:1.55;margin:0;}
 .rb-wrap{overflow-x:auto}.rb-t{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body)}
 .rb-t th,.rb-t td{padding:8px 10px;border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap}
 .rb-t th{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
 .rb-t th:first-child,.rb-t td:first-child{text-align:left}
-.rb-foot summary{cursor:pointer}.rb-foot li{margin:6px 0;line-height:1.55;max-width:80ch}
+.rb-foot summary{cursor:pointer}.rb-foot li{margin:6px 0;line-height:1.55}
 @media print{.rb-panel[hidden]{display:grid!important}.rb-panel+.rb-panel{break-before:page}}
 </style>
 <div class="rb">
@@ -57,10 +57,10 @@
 </div>
 <p class="rb-note" data-show-bank="American Express" hidden>Don't rely on the American Express estimate. When the same method is given a made-up ban date before the real one, it still reports a large "loss", so it can't separate the ban from the collapse in travel spending and card numbers after COVID. It is shown because hiding a failed test would be misleading.</p>
 <div class="rb-kpis">
-<div class="rb-card" id="kpi-effect" data-embeddable><div class="rb-k" data-show-metric="cards">Effect on cards when the ban ended</div><div class="rb-k" data-show-metric="spend" hidden>Average effect on spending during the ban</div><div class="rb-v" data-draw="sel" data-f="effect">...</div><div class="rb-s">90% range <span data-draw="sel" data-f="range">...</span></div></div>
-<div class="rb-card" id="kpi-loss" data-embeddable><div class="rb-k" data-show-metric="cards">Estimated cards lost</div><div class="rb-k" data-show-metric="spend" hidden>Estimated spending lost over the ban</div><div class="rb-v" data-draw="sel" data-f="loss">...</div><div class="rb-s">90% range <span data-draw="sel" data-f="lossrange">...</span>. Below zero means a gain.</div></div>
-<div class="rb-card" id="kpi-naive" data-embeddable><div class="rb-k">What a simple before/after comparison says</div><div class="rb-v" data-draw="sel" data-f="naive">...</div><div class="rb-s">Ignores how the rest of the market moved</div></div>
-<div class="rb-card" id="kpi-rob" data-embeddable><div class="rb-k">Across all <span data-draw="sel" data-f="robn">...</span> re-runs</div><div class="rb-v" data-draw="sel" data-f="rob">...</div><div class="rb-s">Dropping each bank in turn, shorter history, no big rivals</div></div>
+<div class="rb-card" id="kpi-effect" data-embeddable><div class="rb-k" data-show-metric="cards">Effect on cards at end of ban</div><div class="rb-k" data-show-metric="spend" hidden>Average effect on spending</div><div class="rb-v" data-draw="sel" data-f="effect">...</div><div class="rb-s">90% range <span data-draw="sel" data-f="range">...</span></div></div>
+<div class="rb-card" id="kpi-loss" data-embeddable><div class="rb-k" data-show-metric="cards">Estimated cards lost (minus = gain)</div><div class="rb-k" data-show-metric="spend" hidden>Estimated spending lost (minus = gain)</div><div class="rb-v" data-draw="sel" data-f="loss">...</div><div class="rb-s">90% range <span data-draw="sel" data-f="lossrange">...</span></div></div>
+<div class="rb-card" id="kpi-naive" data-embeddable><div class="rb-k">Simple before/after comparison</div><div class="rb-v" data-draw="sel" data-f="naive">...</div><div class="rb-s">Ignores what the market did</div></div>
+<div class="rb-card" id="kpi-rob" data-embeddable><div class="rb-k">Across all <span data-draw="sel" data-f="robn">...</span> re-runs</div><div class="rb-v" data-draw="sel" data-f="rob">...</div><div class="rb-s">Different banks, dates and rivals</div></div>
 </div>
 <div class="rb-card" id="chart-path" data-embeddable>
 <h2 class="rb-h2">Actual, against where the bank would have been without the ban</h2>
@@ -157,7 +157,7 @@ dash.draw('sel', el => { const d = ready(el,'impact'); if(!d) return; const k = 
   const M = (f,t) => mark('impact', f, w, t), amt = v => c ? f1(v) + ' lakh' : cr(v);
   const m = {effect:() => [M('effect_pct', pct(r.effect_pct))], range:() => [M('lo90',pct(r.lo90)),' to ',M('hi90',pct(r.hi90))], loss:() => [M('loss_display',amt(r.loss_display))],
     lossrange:() => [M('loss_lo_display',amt(r.loss_lo_display).replace('-','−')),' to ',M('loss_hi_display',amt(r.loss_hi_display))], naive:() => [M('naive_pct',pct(r.naive_pct))], robn:() => [M('rob_n',String(r.rob_n))], rob:() => [M('rob_min',pct(r.rob_min)),' to ',M('rob_max',pct(r.rob_max))]};
-  el.style.fontSize = el.dataset.f === 'rob' ? '22px' : ''; el.replaceChildren(...m[el.dataset.f]()); });
+  el.style.fontSize = el.dataset.f === 'rob' ? '22px' : ''; el.style.lineHeight = el.dataset.f === 'rob' ? '36px' : ''; el.replaceChildren(...m[el.dataset.f]()); });
 dash.draw('win', el => { const d = ready(el,'winners'); if(!d) return; const r = d.find(x => x.banned_bank === el.dataset.b && x.bank === el.dataset.g); el.replaceChildren(mark('winners','share_change_pp',enc({banned_bank:el.dataset.b,bank:el.dataset.g}), r.share_change_pp.toFixed(1))); });
 dash.draw('rec', el => { const d = ready(el,'recovery'); if(!d) return; const q = Object.fromEntries(el.dataset.w.split('&').map(x => x.split('='))); const r = d.find(x => Object.entries(q).every(([a,b]) => x[a] === b)); el.replaceChildren(mark('recovery','gap_pct',enc(q), Math.abs(r.gap_pct).toFixed(0) + '%')); });
 dash.draw('mkt', el => { const d = ready(el,'market'); if(!d) return; const r = d.find(x => x.month_key === '2026-10'), f = el.dataset.f; el.replaceChildren(mark('market', f, 'month_key=2026-10', f === 'cards_crore' ? r[f].toFixed(1) + ' crore' : f === 'spend_cr' ? cr(r[f]) : '₹' + f0(r[f]))); });
