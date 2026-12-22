@@ -1,6 +1,6 @@
 # What does an RBI credit card ban cost a bank?
 
-RBI barred HDFC Bank (Dec 2020 – Aug 2021) and Kotak Mahindra Bank (Apr 2024 – Feb 2025) from issuing new credit cards.
+RBI barred HDFC Bank (Dec 2020 to Aug 2021) and Kotak Mahindra Bank (Apr 2024 to Feb 2025) from issuing new credit cards.
 This project estimates what each ban cost, who gained, and whether the banks recovered, using 118 months of RBI data.
 
 ![Ban impact](docs/img/impact.png)
@@ -18,11 +18,11 @@ This project estimates what each ban cost, who gained, and whether the banks rec
 4. **ICICI Bank gained most from HDFC's ban:** +1.6 points of card share, about 3x its fair share by size.
 
 ## How sure is this?
-- At the end of each ban, no estimate is significant at the 10% level. There are only two usable bans and 9–16 comparison banks per estimate.
+- At the end of each ban, no estimate is significant at the 10% level. There are only two usable bans and 9 to 16 comparison banks per estimate.
 - The strongest evidence is Kotak's cards from June to October 2024: largest gap of 17 banks, with a 90% range that excludes zero in each month.
 - The sign holds in all 14 (HDFC cards) and 21 (Kotak cards) re-runs of the chosen method. One of the four methods, Trend DiD, gives HDFC cards the opposite sign (+6.3%), but its error on unbanned banks was nearly 3x larger.
 - Trend DiD was added after seeing the first results. It's reported for that reason.
-- American Express (2021–22) was tested and **rejected**: fake ban dates before the real one also produce large "losses".
+- American Express (2021 to 2022) was tested and **rejected**: fake ban dates before the real one also produce large "losses".
 - An on/off timing test for HDFC wasn't conclusive (p = 0.27).
 
 ## Method

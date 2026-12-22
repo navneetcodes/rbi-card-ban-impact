@@ -40,7 +40,7 @@
 <div class="rb">
 <header>
 <h1 class="rb-h1" id="title">What does it cost a bank when RBI stops its credit cards?</h1>
-<p class="rb-lead">RBI barred HDFC Bank in December 2020 and Kotak in April 2024 from issuing new cards. Compared with similar banks that weren't banned, HDFC ended its ban with about <b data-draw="v" data-key="HDFC Bank|cards" data-f="effect_abs">—</b> fewer cards and Kotak with about <b data-draw="v" data-key="Kotak Mahindra|cards" data-f="effect_abs">—</b> fewer. Both end-of-ban estimates have wide error ranges that include zero.</p>
+<p class="rb-lead">RBI barred HDFC Bank in December 2020 and Kotak in April 2024 from issuing new cards. Compared with similar banks that weren't banned, HDFC ended its ban with about <b data-draw="v" data-key="HDFC Bank|cards" data-f="effect_abs">...</b> fewer cards and Kotak with about <b data-draw="v" data-key="Kotak Mahindra|cards" data-f="effect_abs">...</b> fewer. Both end-of-ban estimates have wide error ranges that include zero.</p>
 </header>
 <nav class="rb-tabs" role="tablist" aria-label="Pages">
 <button class="rb-tab" role="tab" data-tab="impact" aria-selected="true">Ban impact</button>
@@ -57,10 +57,10 @@
 </div>
 <p class="rb-note" data-show-bank="American Express" hidden>Don't rely on the American Express estimate. When the same method is given a made-up ban date before the real one, it still reports a large "loss", so it can't separate the ban from the collapse in travel spending and card numbers after COVID. It is shown because hiding a failed test would be misleading.</p>
 <div class="rb-kpis">
-<div class="rb-card" id="kpi-effect" data-embeddable><div class="rb-k" data-show-metric="cards">Effect on cards when the ban ended</div><div class="rb-k" data-show-metric="spend" hidden>Average effect on spending during the ban</div><div class="rb-v" data-draw="sel" data-f="effect">—</div><div class="rb-s">90% range <span data-draw="sel" data-f="range">—</span></div></div>
-<div class="rb-card" id="kpi-loss" data-embeddable><div class="rb-k" data-show-metric="cards">Estimated cards lost</div><div class="rb-k" data-show-metric="spend" hidden>Estimated spending lost over the ban</div><div class="rb-v" data-draw="sel" data-f="loss">—</div><div class="rb-s">90% range <span data-draw="sel" data-f="lossrange">—</span>. Below zero means a gain.</div></div>
-<div class="rb-card" id="kpi-naive" data-embeddable><div class="rb-k">What a simple before/after comparison says</div><div class="rb-v" data-draw="sel" data-f="naive">—</div><div class="rb-s">Ignores how the rest of the market moved</div></div>
-<div class="rb-card" id="kpi-rob" data-embeddable><div class="rb-k">Across all <span data-draw="sel" data-f="robn">—</span> re-runs</div><div class="rb-v" data-draw="sel" data-f="rob">—</div><div class="rb-s">Dropping each bank in turn, shorter history, no big rivals</div></div>
+<div class="rb-card" id="kpi-effect" data-embeddable><div class="rb-k" data-show-metric="cards">Effect on cards when the ban ended</div><div class="rb-k" data-show-metric="spend" hidden>Average effect on spending during the ban</div><div class="rb-v" data-draw="sel" data-f="effect">...</div><div class="rb-s">90% range <span data-draw="sel" data-f="range">...</span></div></div>
+<div class="rb-card" id="kpi-loss" data-embeddable><div class="rb-k" data-show-metric="cards">Estimated cards lost</div><div class="rb-k" data-show-metric="spend" hidden>Estimated spending lost over the ban</div><div class="rb-v" data-draw="sel" data-f="loss">...</div><div class="rb-s">90% range <span data-draw="sel" data-f="lossrange">...</span>. Below zero means a gain.</div></div>
+<div class="rb-card" id="kpi-naive" data-embeddable><div class="rb-k">What a simple before/after comparison says</div><div class="rb-v" data-draw="sel" data-f="naive">...</div><div class="rb-s">Ignores how the rest of the market moved</div></div>
+<div class="rb-card" id="kpi-rob" data-embeddable><div class="rb-k">Across all <span data-draw="sel" data-f="robn">...</span> re-runs</div><div class="rb-v" data-draw="sel" data-f="rob">...</div><div class="rb-s">Dropping each bank in turn, shorter history, no big rivals</div></div>
 </div>
 <div class="rb-card" id="chart-path" data-embeddable>
 <h2 class="rb-h2">Actual, against where the bank would have been without the ban</h2>
@@ -72,8 +72,8 @@
 
 <section class="rb-panel" id="winners" data-panel hidden>
 <div class="rb-ctl"><div class="rb-seg" role="group" aria-label="Banned bank"><button data-set="wbank" data-val="HDFC Bank" aria-pressed="true">HDFC ban</button><button data-set="wbank" data-val="Kotak Mahindra" aria-pressed="false">Kotak ban</button></div></div>
-<p class="rb-lead" data-show-wbank="HDFC Bank">ICICI Bank was the clear winner. It gained <b data-draw="win" data-b="HDFC Bank" data-g="ICICI Bank" data-f="share_change_pp">—</b> percentage points of card share, about three times what its size alone would explain.</p>
-<p class="rb-lead" data-show-wbank="Kotak Mahindra" hidden>HDFC Bank, itself banned three years earlier, gained the most: <b data-draw="win" data-b="Kotak Mahindra" data-g="HDFC Bank" data-f="share_change_pp">—</b> percentage points of card share.</p>
+<p class="rb-lead" data-show-wbank="HDFC Bank">ICICI Bank was the clear winner. It gained <b data-draw="win" data-b="HDFC Bank" data-g="ICICI Bank" data-f="share_change_pp">...</b> percentage points of card share, about three times what its size alone would explain.</p>
+<p class="rb-lead" data-show-wbank="Kotak Mahindra" hidden>HDFC Bank, itself banned three years earlier, gained the most: <b data-draw="win" data-b="Kotak Mahindra" data-g="HDFC Bank" data-f="share_change_pp">...</b> percentage points of card share.</p>
 <div class="rb-card" id="chart-winners" data-embeddable>
 <h2 class="rb-h2">Change in share of all credit cards during the ban</h2>
 <div class="rb-s">Percentage points, last month before the ban to last full month of it. The tick marks each rival's fair share: what it would gain if the lost share were split by size. These are observed changes, not proof that the same customers moved.</div>
@@ -82,7 +82,7 @@
 </section>
 
 <section class="rb-panel" id="recovery" data-panel hidden>
-<p class="rb-lead">After the bans ended, the two banks went different ways. HDFC's card count was back on its no-ban path by April 2022, but its spending was still <b data-draw="rec" data-w="event=HDFC Bank&amp;outcome=spend&amp;month=2022-07">—</b> below in July 2022. Kotak's cards were <b data-draw="rec" data-w="event=Kotak Mahindra&amp;outcome=cards&amp;month=2026-10">—</b> below in October 2026, 20 months after its ban was lifted.</p>
+<p class="rb-lead">After the bans ended, the two banks went different ways. HDFC's card count was back on its no-ban path by April 2022, but its spending was still <b data-draw="rec" data-w="event=HDFC Bank&amp;outcome=spend&amp;month=2022-07">...</b> below in July 2022. Kotak's cards were <b data-draw="rec" data-w="event=Kotak Mahindra&amp;outcome=cards&amp;month=2026-10">...</b> below in October 2026, 20 months after its ban was lifted.</p>
 <div class="rb-two">
 <div class="rb-card" id="chart-rec-h" data-embeddable><h2 class="rb-h2">HDFC: cards came back, spending lagged</h2><div class="rb-s">Gap to the no-ban path, %. Ends July 2022, before RBI's inactive-card rule reset card counts.</div><div class="rb-key"><span><i style="border-color:var(--rb-a)"></i>Cards</span><span><i style="border-color:var(--rb-b);border-top-style:dotted"></i>Spending</span></div><div class="rb-chart dash-skeleton" data-draw="recchart" data-b="HDFC Bank" data-source="recovery"></div></div>
 <div class="rb-card" id="chart-rec-k" data-embeddable><h2 class="rb-h2">Kotak: neither has come back</h2><div class="rb-s">Gap to the no-ban path, %.</div><div class="rb-key"><span><i style="border-color:var(--rb-a)"></i>Cards</span><span><i style="border-color:var(--rb-b);border-top-style:dotted"></i>Spending</span></div><div class="rb-chart dash-skeleton" data-draw="recchart" data-b="Kotak Mahindra" data-source="recovery"></div></div>
@@ -92,9 +92,9 @@
 
 <section class="rb-panel" id="market" data-panel hidden>
 <div class="rb-kpis">
-<div class="rb-card"><div class="rb-k">Credit cards in India, October 2026</div><div class="rb-v" data-draw="mkt" data-f="cards_crore">—</div><div class="rb-s">All banks reporting to RBI</div></div>
-<div class="rb-card"><div class="rb-k">Card spending, October 2026</div><div class="rb-v" data-draw="mkt" data-f="spend_cr">—</div><div class="rb-s">Purchases only, no ATM cash</div></div>
-<div class="rb-card"><div class="rb-k">Spending per card, October 2026</div><div class="rb-v" data-draw="mkt" data-f="spend_per_card">—</div><div class="rb-s">A single month, not an average</div></div>
+<div class="rb-card"><div class="rb-k">Credit cards in India, October 2026</div><div class="rb-v" data-draw="mkt" data-f="cards_crore">...</div><div class="rb-s">All banks reporting to RBI</div></div>
+<div class="rb-card"><div class="rb-k">Card spending, October 2026</div><div class="rb-v" data-draw="mkt" data-f="spend_cr">...</div><div class="rb-s">Purchases only, no ATM cash</div></div>
+<div class="rb-card"><div class="rb-k">Spending per card, October 2026</div><div class="rb-v" data-draw="mkt" data-f="spend_per_card">...</div><div class="rb-s">A single month, not an average</div></div>
 </div>
 <div class="rb-card" id="chart-market" data-embeddable>
 <div class="rb-ctl" style="justify-content:space-between;align-items:center"><h2 class="rb-h2">The four largest issuers and Kotak over time</h2>
@@ -150,7 +150,7 @@ const mon = s => d3.utcFormat('%b %Y')(new Date(s + '-01T00:00:00Z'));
 const T = s => new Date(s + '-01T00:00:00Z');
 function mark(src, field, where, text){ const s = document.createElement('span'); s.dataset.source = src; s.dataset.field = field; if(where) s.dataset.where = where; s.textContent = text; return s; }
 const enc = o => Object.entries(o).map(([k,v]) => k + '=' + encodeURIComponent(v)).join('&');
-function ready(el, id){ const g = dash.data(id); if(g.status !== 'loading') el.classList.remove('dash-skeleton'); if(g.status === 'ok') return g.data; el.replaceChildren(g.status === 'error' ? "This part didn't load." : '—'); return null; }
+function ready(el, id){ const g = dash.data(id); if(g.status !== 'loading') el.classList.remove('dash-skeleton'); if(g.status === 'ok') return g.data; el.replaceChildren(g.status === 'error' ? "This part didn't load." : '...'); return null; }
 
 dash.draw('v', el => { const d = ready(el,'impact'); if(!d) return; const r = d.find(x => x.key === el.dataset.key); el.replaceChildren(mark('impact','effect_pct',enc({key:el.dataset.key}), Math.abs(r.effect_pct).toFixed(0) + '%')); });
 dash.draw('sel', el => { const d = ready(el,'impact'); if(!d) return; const k = S.bank + '|' + S.metric, r = d.find(x => x.key === k), w = enc({key:k}), c = S.metric === 'cards';
