@@ -1,0 +1,214 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.rb{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:grid;gap:20px;font-variant-numeric:tabular-nums}
+.rb-h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0;text-wrap:balance}
+.rb-lead{margin:8px 0 0;max-width:72ch;line-height:1.55;color:var(--color-fg-muted)}
+.rb-lead b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.rb-tabs{display:flex;flex-wrap:wrap;gap:4px 22px;border-bottom:1px solid var(--color-border-line)}
+.rb-tab{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 0;font:inherit;color:var(--color-fg-muted);cursor:pointer}
+.rb-tab[aria-selected="true"]{color:var(--color-fg);border-color:currentColor;font-weight:var(--cds-font-weight-medium)}
+.rb-tab:focus-visible,.rb-seg button:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.rb-panel{display:grid;gap:20px}.rb-panel[hidden]{display:none}
+.rb-ctl{display:flex;flex-wrap:wrap;gap:10px 18px}
+.rb-seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.rb-seg button{background:none;border:0;font:inherit;padding:7px 13px;color:var(--color-fg-muted);cursor:pointer}
+.rb-seg button[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg)}
+.rb-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px}
+.rb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:18px;min-width:0}
+.rb-k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.rb-v{font-family:var(--font-anthropic-serif);font-size:30px;line-height:1.2;margin:4px 0;white-space:nowrap}
+.rb-s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.45}
+.rb-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px;line-height:1.35}
+.rb-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px}
+.rb-chart{position:relative;min-height:300px;margin-top:12px}
+.rb-chart text{font-family:var(--font-anthropic-sans);font-size:12px;fill:var(--cds-text-secondary)}
+.rb-chart .lab{fill:var(--color-fg)}
+.rb-chart .grid line{stroke:var(--cds-chart-grid)}.rb-chart .domain{display:none}
+.rb-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:12px;line-height:1.5;opacity:0;white-space:nowrap;z-index:2}
+.rb-key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:8px}
+.rb-key i{display:inline-block;width:18px;height:0;border-top:2.5px solid;vertical-align:middle;margin-right:6px}
+.rb-note{border-left:3px solid var(--color-warn);padding:2px 0 2px 14px;line-height:1.55;margin:0;max-width:78ch}
+.rb-wrap{overflow-x:auto}.rb-t{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body)}
+.rb-t th,.rb-t td{padding:8px 10px;border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap}
+.rb-t th{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.rb-t th:first-child,.rb-t td:first-child{text-align:left}
+.rb-foot summary{cursor:pointer}.rb-foot li{margin:6px 0;line-height:1.55;max-width:80ch}
+@media print{.rb-panel[hidden]{display:grid!important}.rb-panel+.rb-panel{break-before:page}}
+</style>
+<div class="rb">
+<header>
+<h1 class="rb-h1" id="title">What does it cost a bank when RBI stops its credit cards?</h1>
+<p class="rb-lead">RBI barred HDFC Bank in December 2020 and Kotak in April 2024 from issuing new cards. Compared with similar banks that weren't banned, HDFC ended its ban with about <b data-draw="v" data-key="HDFC Bank|cards" data-f="effect_abs">—</b> fewer cards and Kotak with about <b data-draw="v" data-key="Kotak Mahindra|cards" data-f="effect_abs">—</b> fewer. Both end-of-ban estimates have wide error ranges that include zero.</p>
+</header>
+<nav class="rb-tabs" role="tablist" aria-label="Pages">
+<button class="rb-tab" role="tab" data-tab="impact" aria-selected="true">Ban impact</button>
+<button class="rb-tab" role="tab" data-tab="winners" aria-selected="false">Who gained</button>
+<button class="rb-tab" role="tab" data-tab="recovery" aria-selected="false">Recovery</button>
+<button class="rb-tab" role="tab" data-tab="market" aria-selected="false">Market</button>
+<button class="rb-tab" role="tab" data-tab="trust" aria-selected="false">How sure are we?</button>
+</nav>
+
+<section class="rb-panel" id="impact" data-panel>
+<div class="rb-ctl">
+<div class="rb-seg" role="group" aria-label="Bank"><button data-set="bank" data-val="HDFC Bank" aria-pressed="true">HDFC Bank</button><button data-set="bank" data-val="Kotak Mahindra" aria-pressed="false">Kotak</button><button data-set="bank" data-val="American Express" aria-pressed="false">American Express</button></div>
+<div class="rb-seg" role="group" aria-label="Measure"><button data-set="metric" data-val="cards" aria-pressed="true">Cards</button><button data-set="metric" data-val="spend" aria-pressed="false">Spending</button></div>
+</div>
+<p class="rb-note" data-show-bank="American Express" hidden>Don't rely on the American Express estimate. When the same method is given a made-up ban date before the real one, it still reports a large "loss", so it can't separate the ban from the collapse in travel spending and card numbers after COVID. It is shown because hiding a failed test would be misleading.</p>
+<div class="rb-kpis">
+<div class="rb-card" id="kpi-effect" data-embeddable><div class="rb-k" data-show-metric="cards">Effect on cards when the ban ended</div><div class="rb-k" data-show-metric="spend" hidden>Average effect on spending during the ban</div><div class="rb-v" data-draw="sel" data-f="effect">—</div><div class="rb-s">90% range <span data-draw="sel" data-f="range">—</span></div></div>
+<div class="rb-card" id="kpi-loss" data-embeddable><div class="rb-k" data-show-metric="cards">Estimated cards lost</div><div class="rb-k" data-show-metric="spend" hidden>Estimated spending lost over the ban</div><div class="rb-v" data-draw="sel" data-f="loss">—</div><div class="rb-s">90% range <span data-draw="sel" data-f="lossrange">—</span>. Below zero means a gain.</div></div>
+<div class="rb-card" id="kpi-naive" data-embeddable><div class="rb-k">What a simple before/after comparison says</div><div class="rb-v" data-draw="sel" data-f="naive">—</div><div class="rb-s">Ignores how the rest of the market moved</div></div>
+<div class="rb-card" id="kpi-rob" data-embeddable><div class="rb-k">Across all <span data-draw="sel" data-f="robn">—</span> re-runs</div><div class="rb-v" data-draw="sel" data-f="rob">—</div><div class="rb-s">Dropping each bank in turn, shorter history, no big rivals</div></div>
+</div>
+<div class="rb-card" id="chart-path" data-embeddable>
+<h2 class="rb-h2">Actual, against where the bank would have been without the ban</h2>
+<div class="rb-s"><span data-show-metric="cards">Credit cards in lakh, month end.</span><span data-show-metric="spend" hidden>Card spending per month, ₹ crore.</span> Shaded months: ban in force. The estimate matches the bank's trend before the ban, not its exact level, so the lines can run apart earlier on.</div>
+<div class="rb-key"><span><i style="border-color:var(--rb-a)"></i>Actual</span><span><i style="border-color:var(--cds-chart-muted);border-top-style:dashed"></i>Estimated without a ban</span></div>
+<div class="rb-chart dash-skeleton" data-draw="path" data-source="paths"></div>
+</div>
+</section>
+
+<section class="rb-panel" id="winners" data-panel hidden>
+<div class="rb-ctl"><div class="rb-seg" role="group" aria-label="Banned bank"><button data-set="wbank" data-val="HDFC Bank" aria-pressed="true">HDFC ban</button><button data-set="wbank" data-val="Kotak Mahindra" aria-pressed="false">Kotak ban</button></div></div>
+<p class="rb-lead" data-show-wbank="HDFC Bank">ICICI Bank was the clear winner. It gained <b data-draw="win" data-b="HDFC Bank" data-g="ICICI Bank" data-f="share_change_pp">—</b> percentage points of card share, about three times what its size alone would explain.</p>
+<p class="rb-lead" data-show-wbank="Kotak Mahindra" hidden>HDFC Bank, itself banned three years earlier, gained the most: <b data-draw="win" data-b="Kotak Mahindra" data-g="HDFC Bank" data-f="share_change_pp">—</b> percentage points of card share.</p>
+<div class="rb-card" id="chart-winners" data-embeddable>
+<h2 class="rb-h2">Change in share of all credit cards during the ban</h2>
+<div class="rb-s">Percentage points, last month before the ban to last full month of it. The tick marks each rival's fair share: what it would gain if the lost share were split by size. These are observed changes, not proof that the same customers moved.</div>
+<div class="rb-chart dash-skeleton" data-draw="winchart" data-source="winners"></div>
+</div>
+</section>
+
+<section class="rb-panel" id="recovery" data-panel hidden>
+<p class="rb-lead">After the bans ended, the two banks went different ways. HDFC's card count was back on its no-ban path by April 2022, but its spending was still <b data-draw="rec" data-w="event=HDFC Bank&amp;outcome=spend&amp;month=2022-07">—</b> below in July 2022. Kotak's cards were <b data-draw="rec" data-w="event=Kotak Mahindra&amp;outcome=cards&amp;month=2026-10">—</b> below in October 2026, 20 months after its ban was lifted.</p>
+<div class="rb-two">
+<div class="rb-card" id="chart-rec-h" data-embeddable><h2 class="rb-h2">HDFC: cards came back, spending lagged</h2><div class="rb-s">Gap to the no-ban path, %. Ends July 2022, before RBI's inactive-card rule reset card counts.</div><div class="rb-key"><span><i style="border-color:var(--rb-a)"></i>Cards</span><span><i style="border-color:var(--rb-b);border-top-style:dotted"></i>Spending</span></div><div class="rb-chart dash-skeleton" data-draw="recchart" data-b="HDFC Bank" data-source="recovery"></div></div>
+<div class="rb-card" id="chart-rec-k" data-embeddable><h2 class="rb-h2">Kotak: neither has come back</h2><div class="rb-s">Gap to the no-ban path, %.</div><div class="rb-key"><span><i style="border-color:var(--rb-a)"></i>Cards</span><span><i style="border-color:var(--rb-b);border-top-style:dotted"></i>Spending</span></div><div class="rb-chart dash-skeleton" data-draw="recchart" data-b="Kotak Mahindra" data-source="recovery"></div></div>
+</div>
+<p class="rb-note">The strongest evidence is Kotak's cards from June to October 2024: the gap was the largest of all 17 banks tested, and its 90% range excluded zero in each month. Every other range here includes zero, and ranges widen as time passes, so read the long-run gaps as a pattern rather than proof. More than a third of Kotak's drop came in June 2024 alone, which could partly be a clean-up of unused cards.</p>
+</section>
+
+<section class="rb-panel" id="market" data-panel hidden>
+<div class="rb-kpis">
+<div class="rb-card"><div class="rb-k">Credit cards in India, October 2026</div><div class="rb-v" data-draw="mkt" data-f="cards_crore">—</div><div class="rb-s">All banks reporting to RBI</div></div>
+<div class="rb-card"><div class="rb-k">Card spending, October 2026</div><div class="rb-v" data-draw="mkt" data-f="spend_cr">—</div><div class="rb-s">Purchases only, no ATM cash</div></div>
+<div class="rb-card"><div class="rb-k">Spending per card, October 2026</div><div class="rb-v" data-draw="mkt" data-f="spend_per_card">—</div><div class="rb-s">A single month, not an average</div></div>
+</div>
+<div class="rb-card" id="chart-market" data-embeddable>
+<div class="rb-ctl" style="justify-content:space-between;align-items:center"><h2 class="rb-h2">The four largest issuers and Kotak over time</h2>
+<select class="dash-select" data-metric aria-label="Measure"><option value="spend_share_pct">Share of spending, %</option><option value="card_share_pct">Share of cards, %</option><option value="spend_per_card">Spending per card, ₹</option><option value="cards_lakh">Cards, lakh</option></select></div>
+<div class="rb-s">Shaded: HDFC's and Kotak's bans. Citi's cards are counted with Axis throughout, because Axis took them over in March 2023.</div>
+<div class="rb-chart dash-skeleton" style="min-height:360px" data-draw="mktchart" data-source="kpi"></div>
+</div>
+<div class="rb-card" id="table-market"><h2 class="rb-h2">Issuers in October 2026</h2><div class="rb-wrap"><table class="rb-t" data-source="latest" data-row-key="bank"><thead><tr><th data-field="bank">Bank</th><th data-field="cards_lakh">Cards, lakh</th><th data-field="card_share_pct">Card share</th><th data-field="spend_share_pct">Spend share</th><th data-field="spend_per_card">Spend per card</th><th data-field="online_pct">Online</th></tr></thead><tbody data-draw="mkttable"></tbody></table></div></div>
+</section>
+
+<section class="rb-panel" id="trust" data-panel hidden>
+<p class="rb-lead">The method was run on banks that were never banned. A good method should find no effect there. The spread of those false "effects" sets the error ranges on this page.</p>
+<div class="rb-two">
+<div class="rb-card" id="chart-placebo" data-embeddable><h2 class="rb-h2">The banned bank against banks that weren't banned</h2><div class="rb-s"><span data-show-bank="HDFC Bank">HDFC Bank</span><span data-show-bank="Kotak Mahindra" hidden>Kotak</span><span data-show-bank="American Express" hidden>American Express</span>, <span data-show-metric="cards">cards</span><span data-show-metric="spend" hidden>spending</span>, estimated effect in %. Change the bank on the Ban impact page.</div><div class="rb-chart dash-skeleton" data-draw="placebo" data-source="placebo"></div></div>
+<div class="rb-card"><h2 class="rb-h2">Results of every test</h2><div class="rb-wrap"><table class="rb-t" data-source="impact" data-row-key="key"><thead><tr><th data-field="key">Estimate</th><th data-field="effect_pct">Effect</th><th data-field="placebo_rmse_pct">Typical false effect</th><th data-field="fake_avg">Fake-date test</th><th data-field="p_rank">p-value</th></tr></thead><tbody data-draw="testtable"></tbody></table></div><p class="rb-s" style="margin-top:12px">Fake-date test: average "effect" found when the ban is pretended to start earlier. It should be near zero. HDFC passes. American Express fails. Kotak has too little clean history to run it. p-value: chance of ranking this low if the ban did nothing. None is below 0.10.</p></div>
+</div>
+<details class="rb-foot"><summary>How the estimate works and what it can't tell you</summary><ul>
+<li>The no-ban path is a weighted mix of other banks, chosen to track the banned bank before the ban (synthetic difference-in-differences). Four methods were compared, and the one with the smallest false effects was used for each estimate.</li>
+<li>The fourth method was added after seeing the first results. It did worse on HDFC and Kotak, and for HDFC's card count it pointed the other way, so the sign isn't unanimous.</li>
+<li>Banks under their own RBI restriction, with under 5 lakh cards, or with sudden jumps in card count were left out as comparison banks.</li>
+<li>Some customers will have moved to the comparison banks, which exaggerates the loss. If every lost card moved, HDFC's card loss would be about 4.9% instead of 6.4%, and Kotak's about 18.3% instead of 19.2%.</li>
+<li>RBI publishes bank totals, not customers. This can't show who switched, or what the ban did to profit.</li>
+<li>Data: RBI's monthly bank-wise card files, January 2017 to October 2026, checked against RBI's own totals.</li>
+</ul></details>
+</section>
+</div>
+<script>
+const S = window.rbS = {bank:'HDFC Bank', metric:'cards', wbank:'HDFC Bank', tab:'impact', m:'spend_share_pct'};
+const root = document.querySelector('#dash-root') || document;
+root.querySelectorAll('.rb').forEach(e => { e.style.setProperty('--rb-a', dash.colors[0]); e.style.setProperty('--rb-b', dash.colors[1]); });
+function sync(){
+  root.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', S[b.dataset.set] === b.dataset.val));
+  [['bank','showBank'],['metric','showMetric'],['wbank','showWbank']].forEach(([k,d]) => root.querySelectorAll('[data-show-' + k + ']').forEach(e => { e.hidden = e.dataset[d] !== S[k]; }));
+}
+root.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => { S[b.dataset.set] = b.dataset.val; sync(); ['sel','path','winchart','placebo'].forEach(n => dash.draw(n)); }));
+function go(t){ if(!root.querySelector('[data-panel]#' + t)) return; S.tab = t;
+  root.querySelectorAll('[data-panel]').forEach(p => { p.hidden = p.id !== t; });
+  root.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === t)); }
+root.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => { go(b.dataset.tab); dash.setLink(b.dataset.tab); }));
+root.querySelectorAll('[data-metric]').forEach(s => s.addEventListener('change', () => { S.m = s.value; dash.draw('mktchart'); }));
+sync(); { const h = location.hash.slice(1); if(['impact','winners','recovery','market','trust'].includes(h)) go(h); }
+
+dash.calc('latest', {inputs:['kpi'], title:'Issuers in October 2026', description:'The rows for the latest month, largest spender first.', fn:(kpi) => kpi.filter(r => r.month_key === '2026-10').sort((a,b) => a.spend_rank - b.spend_rank)});
+
+const f0 = d3.format(',.0f'), f1 = d3.format(',.1f');
+const pct = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
+const cr = v => (v < 0 ? '−' : '') + '₹' + (Math.abs(v) >= 1e5 ? d3.format('.2f')(Math.abs(v)/1e5) + ' lakh cr' : f0(Math.abs(v)) + ' cr');
+const mon = s => d3.utcFormat('%b %Y')(new Date(s + '-01T00:00:00Z'));
+const T = s => new Date(s + '-01T00:00:00Z');
+function mark(src, field, where, text){ const s = document.createElement('span'); s.dataset.source = src; s.dataset.field = field; if(where) s.dataset.where = where; s.textContent = text; return s; }
+const enc = o => Object.entries(o).map(([k,v]) => k + '=' + encodeURIComponent(v)).join('&');
+function ready(el, id){ const g = dash.data(id); if(g.status !== 'loading') el.classList.remove('dash-skeleton'); if(g.status === 'ok') return g.data; el.replaceChildren(g.status === 'error' ? "This part didn't load." : '—'); return null; }
+
+dash.draw('v', el => { const d = ready(el,'impact'); if(!d) return; const r = d.find(x => x.key === el.dataset.key); el.replaceChildren(mark('impact','effect_pct',enc({key:el.dataset.key}), Math.abs(r.effect_pct).toFixed(0) + '%')); });
+dash.draw('sel', el => { const d = ready(el,'impact'); if(!d) return; const k = S.bank + '|' + S.metric, r = d.find(x => x.key === k), w = enc({key:k}), c = S.metric === 'cards';
+  const M = (f,t) => mark('impact', f, w, t), amt = v => c ? f1(v) + ' lakh' : cr(v);
+  const m = {effect:() => [M('effect_pct', pct(r.effect_pct))], range:() => [M('lo90',pct(r.lo90)),' to ',M('hi90',pct(r.hi90))], loss:() => [M('loss_display',amt(r.loss_display))],
+    lossrange:() => [M('loss_lo_display',amt(r.loss_lo_display).replace('-','−')),' to ',M('loss_hi_display',amt(r.loss_hi_display))], naive:() => [M('naive_pct',pct(r.naive_pct))], robn:() => [M('rob_n',String(r.rob_n))], rob:() => [M('rob_min',pct(r.rob_min)),' to ',M('rob_max',pct(r.rob_max))]};
+  el.style.fontSize = el.dataset.f === 'rob' ? '22px' : ''; el.replaceChildren(...m[el.dataset.f]()); });
+dash.draw('win', el => { const d = ready(el,'winners'); if(!d) return; const r = d.find(x => x.banned_bank === el.dataset.b && x.bank === el.dataset.g); el.replaceChildren(mark('winners','share_change_pp',enc({banned_bank:el.dataset.b,bank:el.dataset.g}), r.share_change_pp.toFixed(1))); });
+dash.draw('rec', el => { const d = ready(el,'recovery'); if(!d) return; const q = Object.fromEntries(el.dataset.w.split('&').map(x => x.split('='))); const r = d.find(x => Object.entries(q).every(([a,b]) => x[a] === b)); el.replaceChildren(mark('recovery','gap_pct',enc(q), Math.abs(r.gap_pct).toFixed(0) + '%')); });
+dash.draw('mkt', el => { const d = ready(el,'market'); if(!d) return; const r = d.find(x => x.month_key === '2026-10'), f = el.dataset.f; el.replaceChildren(mark('market', f, 'month_key=2026-10', f === 'cards_crore' ? r[f].toFixed(1) + ' crore' : f === 'spend_cr' ? cr(r[f]) : '₹' + f0(r[f]))); });
+
+function lines(el, {series, fmt, tick, bands = [], zero = false, h = 320, area = null, label}){
+  el.replaceChildren(); const W = Math.max(280, el.clientWidth), all = series.flatMap(s => s.pts);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', h).attr('role','img').attr('aria-label', label);
+  const lo = Math.min(...all.map(p => p.y), ...(area ? area.map(p => p.lo) : [])), hi = Math.max(...all.map(p => p.y), ...(area ? area.map(p => p.hi) : []));
+  const y = d3.scaleLinear().domain(zero ? [lo, Math.max(hi, 0)] : [lo, hi]).nice(5);
+  const probe = svg.append('text').text(''); let ml = 0; y.ticks(5).forEach(t => { probe.text(tick(t)); ml = Math.max(ml, probe.node().getComputedTextLength()); });
+  let mr = 24; series.filter(s => s.end).forEach(s => { probe.text(s.name); mr = Math.max(mr, probe.node().getComputedTextLength() + 12); }); probe.remove(); ml += 10;
+  const x = d3.scaleUtc().domain(d3.extent(all, p => p.x)).range([ml, W - mr]); y.range([h - 26, 14]);
+  bands.forEach(b => { const a = Math.max(ml, x(b[0])), z = Math.min(W - mr, x(b[1])); if(z > a) svg.append('rect').attr('x', a).attr('width', z - a).attr('y', 14).attr('height', h - 40).style('fill','var(--cds-chart-muted)').style('opacity', .16); });
+  svg.append('g').attr('class','grid').attr('transform', `translate(${ml},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - ml - mr)).tickFormat(tick));
+  svg.append('g').attr('transform', `translate(0,${h - 26})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.min(8, Math.floor((W - ml - mr) / 90)))).tickSize(0).tickPadding(9).tickFormat(d3.utcFormat((x.domain()[1] - x.domain()[0]) > 1.3e11 ? '%Y' : '%b %y')));
+  if(zero) svg.append('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y(0)).attr('y2', y(0)).style('stroke','var(--cds-chart-axis)').style('stroke-width', 1.5);
+  const ends = series.filter(s => s.end).map(s => ({s, y:y(s.pts.at(-1).y)})).sort((a,b) => a.y - b.y); ends.forEach((e,i) => { if(i && e.y - ends[i-1].y < 15) e.y = ends[i-1].y + 15; }); 
+  series.forEach(s => svg.append('path').attr('fill','none').style('stroke', s.color).style('stroke-width', s.w || 2.25).attr('stroke-dasharray', s.dash || null).attr('stroke-linejoin','round').attr('d', d3.line().x(p => x(p.x)).y(p => y(p.y))(s.pts)));
+  ends.forEach(e => svg.append('text').attr('class','lab').attr('x', W - mr + 7).attr('y', e.y + 4).text(e.s.name));
+  const rule = svg.append('line').attr('y1', 14).attr('y2', h - 26).style('stroke','var(--cds-chart-reference)').style('opacity', 0);
+  const tip = document.createElement('div'); tip.className = 'rb-tip'; el.append(tip); const xs = series[0].pts.map(p => p.x);
+  svg.on('pointermove', ev => { const px = d3.pointer(ev)[0], i = d3.bisector(d => d).center(xs, x.invert(px)), X = x(xs[i]); rule.attr('x1', X).attr('x2', X).style('opacity', 1); tip.replaceChildren();
+      const b = document.createElement('b'); b.textContent = d3.utcFormat('%b %Y')(xs[i]); tip.append(b); series.forEach(s => { const p = s.pts.find(q => +q.x === +xs[i]); if(p){ const l = document.createElement('div'); l.textContent = s.name + ': ' + fmt(p.y); tip.append(l); } });
+      tip.style.opacity = 1; const w = tip.offsetWidth; tip.style.left = Math.max(0, X + 12 + w > W ? X - w - 12 : X + 12) + 'px'; tip.style.top = '18px'; }).on('pointerleave', () => { rule.style('opacity', 0); tip.style.opacity = 0; });
+}
+const BAN = {'HDFC Bank':['2020-12','2021-08'],'Kotak Mahindra':['2024-05','2025-02'],'American Express':['2021-05','2022-08']};
+dash.draw('path', el => { const d = ready(el,'paths'); if(!d) return; const c = S.metric === 'cards', r = d.filter(x => x.event === S.bank && x.outcome === S.metric), P = f => r.map(x => ({x:T(x.month), y:x[f]}));
+  const L = r.filter(x => x.phase === 'ban').at(-1);
+  lines(el, {series:[{name:'Actual',pts:P('actual'),color:dash.colors[0],w:2.75},{name:'Without a ban',pts:P('counterfactual'),color:'var(--cds-chart-muted)',dash:'6 4'}], fmt:v => c ? f1(v) + ' lakh' : cr(v), tick:v => c ? f0(v) : '₹' + f0(v), bands:[BAN[S.bank].map(T)], h:360,
+    label:`${S.bank}: actual against estimated no-ban path. In ${mon(L.month)}, the last full month of the ban, actual was ${f1(L.actual)} and the no-ban estimate ${f1(L.counterfactual)}.`}); });
+dash.draw('recchart', el => { const d = ready(el,'recovery'); if(!d) return; const r = d.filter(x => x.event === el.dataset.b), P = o => r.filter(x => x.outcome === o).map(x => ({x:T(x.month), y:x.gap_pct}));
+  lines(el, {series:[{name:'Cards',pts:P('cards'),color:dash.colors[0]},{name:'Spending',pts:P('spend'),color:dash.colors[1],dash:'2 4'}], fmt:pct, tick:v => v + '%', zero:true, bands:[BAN[el.dataset.b].map(T)], label:`${el.dataset.b}: gap to the no-ban path for cards and spending, latest cards ${pct(P('cards').at(-1).y)}, spending ${pct(P('spend').at(-1).y)}.`}); });
+dash.draw('mktchart', el => { const d = ready(el,'kpi'); if(!d) return; const B = [['HDFC Bank','HDFC'],['SBI Card','SBI'],['ICICI Bank','ICICI'],['Axis + Citi','Axis + Citi'],['Kotak Mahindra','Kotak']], m = S.m, sh = m.endsWith('share_pct'), rs = m === 'spend_per_card';
+  const ser = B.map(([b,n],i) => ({name:n, end:true, color:dash.colors[i], dash:[null,'8 3',null,'2 3','8 3 2 3'][i], pts:d.filter(x => x.bank === b && x.month_key >= '2018-01').sort((p,q) => p.month_key < q.month_key ? -1 : 1).map(x => ({x:T(x.month_key), y:x[m]}))}));
+  lines(el, {series:ser, fmt:v => sh ? v.toFixed(1) + '%' : rs ? '₹' + f0(v) : f1(v) + ' lakh', tick:v => sh ? v + '%' : rs ? '₹' + f0(v) : f0(v), bands:[BAN['HDFC Bank'].map(T), BAN['Kotak Mahindra'].map(T)], h:380, label:'Five issuers from 2018 to October 2026: ' + ser.map(s => s.name + ' ' + s.pts.at(-1).y.toFixed(1)).join(', ')}); });
+
+function bars(el, rows, {fmt, hl, tickv, h0 = 30, label, tipf}){
+  el.replaceChildren(); const W = Math.max(280, el.clientWidth), h = rows.length * h0 + 30, svg = d3.select(el).append('svg').attr('width', W).attr('height', h).attr('role','img').attr('aria-label', label);
+  const probe = svg.append('text'); let ml = 0; rows.forEach(r => { probe.text(r.name); ml = Math.max(ml, probe.node().getComputedTextLength()); }); probe.remove(); ml += 12;
+  const ex = d3.extent([0, ...rows.map(r => r.v), ...rows.map(r => r.t ?? 0)]), x = d3.scaleLinear().domain(ex).range([ml + (ex[0] < 0 ? 52 : 0), W - (ex[1] > 0 ? 56 : 4)]);
+  const tip = document.createElement('div'); tip.className = 'rb-tip';
+  const g = svg.selectAll('g').data(rows).join('g').attr('transform', (r,i) => `translate(0,${i * h0 + 8})`);
+  g.append('rect').attr('width', W).attr('height', h0).attr('fill','transparent');
+  g.append('text').attr('class', r => r.hl ? 'lab' : null).style('font-weight', r => r.hl ? 600 : null).attr('x', 0).attr('y', h0 / 2 + 4).text(r => r.name);
+  g.append('rect').attr('x', r => Math.min(x(0), x(r.v))).attr('width', r => Math.max(1, Math.abs(x(r.v) - x(0)))).attr('y', 5).attr('height', h0 - 11).attr('rx', 2).style('fill', r => r.hl ? dash.colors[1] : r.c ? dash.colors[0] : 'var(--cds-chart-muted)');
+  g.filter(r => r.t != null).append('line').attr('x1', r => x(r.t)).attr('x2', r => x(r.t)).attr('y1', 1).attr('y2', h0 - 2).style('stroke','var(--color-fg)').style('stroke-width', 2);
+  g.append('text').attr('class','lab').attr('text-anchor', r => r.v < 0 ? 'end' : 'start').attr('x', r => r.v < 0 ? x(r.v) - 6 : Math.max(x(r.v), r.t != null ? x(r.t) : 0) + 6).attr('y', h0 / 2 + 4).text(r => fmt(r.v));
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 4).attr('y2', h - 20).style('stroke','var(--cds-chart-axis)');
+  el.append(tip); g.on('pointerenter pointermove', (ev, r) => { tip.textContent = tipf(r); tip.style.opacity = 1; const [px,py] = d3.pointer(ev, el), w = tip.offsetWidth; tip.style.left = Math.max(0, Math.min(W - w, px + 12)) + 'px'; tip.style.top = (py + 14) + 'px'; }).on('pointerleave', () => { tip.style.opacity = 0; });
+}
+dash.draw('winchart', el => { const d = ready(el,'winners'); if(!d) return; const pp = v => (v > 0 ? '+' : '−') + Math.abs(v).toFixed(2);
+  const r = d.filter(x => x.banned_bank === S.wbank && x.bank !== 'Others' && (Math.abs(x.share_change_pp) > .12)).sort((a,b) => b.share_change_pp - a.share_change_pp).map(x => ({name:x.bank, v:x.share_change_pp, t:x.fair_share_pp, hl:x.bank === S.wbank, c:x.share_change_pp > 0, a:x.cards_added_lakh}));
+  bars(el, r, {fmt:pp, label:'Share change: ' + r.map(x => x.name + ' ' + pp(x.v)).join(', '), tipf:x => `${x.name}: ${pp(x.v)} points` + (x.t != null ? `, fair share ${pp(x.t)}` : '') + `, ${x.a < 0 ? 'lost' : 'added'} ${f1(Math.abs(x.a))} lakh cards`}); });
+dash.draw('placebo', el => { const d = ready(el,'placebo'); if(!d) return; const r = d.filter(x => x.event === S.bank && x.outcome === S.metric).sort((a,b) => a.effect_pct - b.effect_pct).map(x => ({name:x.placebo_bank, v:x.effect_pct, hl:x.kind === 'Banned'}));
+  bars(el, r, {h0:26, fmt:pct, label:'Estimated effects: ' + r.map(x => x.name + ' ' + pct(x.v)).join(', '), tipf:x => `${x.name}: ${pct(x.v)}` + (x.hl ? ' (banned)' : ' (never banned in this window)')}); });
+function rowsOf(el, rows, keyf, cells){ el.replaceChildren(...rows.map(r => { const tr = document.createElement('tr'); tr.dataset.key = keyf(r); cells(r).forEach(t => { const td = document.createElement('td'); td.textContent = t; tr.append(td); }); return tr; })); }
+dash.draw('mkttable', el => { const g = dash.data('latest'); if(g.status !== 'ok'){ el.replaceChildren(); return; } rowsOf(el, g.data, r => r.bank, r => [r.bank, f1(r.cards_lakh), r.card_share_pct.toFixed(1) + '%', r.spend_share_pct.toFixed(1) + '%', '₹' + f0(r.spend_per_card), r.online_pct.toFixed(0) + '%']); });
+dash.draw('testtable', el => { const g = dash.data('impact'); if(g.status !== 'ok'){ el.replaceChildren(); return; } const N = {'Kotak Mahindra':'Kotak','HDFC Bank':'HDFC','American Express':'Amex'}; rowsOf(el, g.data, r => r.key, r => [N[r.event] + ', ' + (r.outcome === 'cards' ? 'cards' : 'spending'), pct(r.effect_pct), '±' + r.placebo_rmse_pct.toFixed(1) + '%', r.fake_avg == null ? 'Not possible' : pct(r.fake_avg), r.p_rank.toFixed(2)]); });
+</script>

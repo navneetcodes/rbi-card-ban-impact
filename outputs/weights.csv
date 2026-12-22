@@ -1,0 +1,265 @@
+event,outcome,method,bank,weight
+HDFC Bank,cards,DiD,Axis + Citi,0.1
+HDFC Bank,cards,DiD,Bank of Baroda,0.1
+HDFC Bank,cards,DiD,HSBC,0.1
+HDFC Bank,cards,DiD,ICICI Bank,0.1
+HDFC Bank,cards,DiD,IndusInd Bank,0.1
+HDFC Bank,cards,DiD,Kotak Mahindra,0.1
+HDFC Bank,cards,DiD,RBL Bank,0.1
+HDFC Bank,cards,DiD,SBI Card,0.1
+HDFC Bank,cards,DiD,Standard Chartered,0.1
+HDFC Bank,cards,DiD,Yes Bank,0.1
+HDFC Bank,cards,SC,Axis + Citi,0.09668963753865083
+HDFC Bank,cards,SC,Bank of Baroda,0.0
+HDFC Bank,cards,SC,HSBC,0.0
+HDFC Bank,cards,SC,ICICI Bank,0.02451815190550365
+HDFC Bank,cards,SC,IndusInd Bank,0.09153286198489706
+HDFC Bank,cards,SC,Kotak Mahindra,8.030886652870755e-18
+HDFC Bank,cards,SC,RBL Bank,2.069037687103935e-17
+HDFC Bank,cards,SC,SBI Card,0.2993129621622232
+HDFC Bank,cards,SC,Standard Chartered,0.48794638640872523
+HDFC Bank,cards,SC,Yes Bank,0.0
+HDFC Bank,cards,SDID,Axis + Citi,0.1390891967640554
+HDFC Bank,cards,SDID,Bank of Baroda,1.23779991952433e-16
+HDFC Bank,cards,SDID,HSBC,0.10669202284313374
+HDFC Bank,cards,SDID,ICICI Bank,0.08583311608176188
+HDFC Bank,cards,SDID,IndusInd Bank,0.09090403432920373
+HDFC Bank,cards,SDID,Kotak Mahindra,0.05708913931805095
+HDFC Bank,cards,SDID,RBL Bank,2.351280516584069e-17
+HDFC Bank,cards,SDID,SBI Card,0.1053215837027147
+HDFC Bank,cards,SDID,Standard Chartered,0.41507090696107934
+HDFC Bank,cards,SDID,Yes Bank,0.0
+HDFC Bank,cards,Trend DiD,Axis + Citi,0.1
+HDFC Bank,cards,Trend DiD,Bank of Baroda,0.1
+HDFC Bank,cards,Trend DiD,HSBC,0.1
+HDFC Bank,cards,Trend DiD,ICICI Bank,0.1
+HDFC Bank,cards,Trend DiD,IndusInd Bank,0.1
+HDFC Bank,cards,Trend DiD,Kotak Mahindra,0.1
+HDFC Bank,cards,Trend DiD,RBL Bank,0.1
+HDFC Bank,cards,Trend DiD,SBI Card,0.1
+HDFC Bank,cards,Trend DiD,Standard Chartered,0.1
+HDFC Bank,cards,Trend DiD,Yes Bank,0.1
+HDFC Bank,spend,DiD,Axis + Citi,0.1111111111111111
+HDFC Bank,spend,DiD,Bank of Baroda,0.1111111111111111
+HDFC Bank,spend,DiD,HSBC,0.1111111111111111
+HDFC Bank,spend,DiD,ICICI Bank,0.1111111111111111
+HDFC Bank,spend,DiD,IndusInd Bank,0.1111111111111111
+HDFC Bank,spend,DiD,Kotak Mahindra,0.1111111111111111
+HDFC Bank,spend,DiD,RBL Bank,0.1111111111111111
+HDFC Bank,spend,DiD,SBI Card,0.1111111111111111
+HDFC Bank,spend,DiD,Yes Bank,0.1111111111111111
+HDFC Bank,spend,SC,Axis + Citi,0.31340735765929356
+HDFC Bank,spend,SC,Bank of Baroda,0.15781016962364838
+HDFC Bank,spend,SC,HSBC,5.936760210508181e-18
+HDFC Bank,spend,SC,ICICI Bank,0.22583309214462335
+HDFC Bank,spend,SC,IndusInd Bank,2.144305224564618e-17
+HDFC Bank,spend,SC,Kotak Mahindra,0.0
+HDFC Bank,spend,SC,RBL Bank,1.511555391734991e-17
+HDFC Bank,spend,SC,SBI Card,0.3029493805724348
+HDFC Bank,spend,SC,Yes Bank,0.0
+HDFC Bank,spend,SDID,Axis + Citi,0.15021266600871108
+HDFC Bank,spend,SDID,Bank of Baroda,0.10707175141497514
+HDFC Bank,spend,SDID,HSBC,0.11088938809188276
+HDFC Bank,spend,SDID,ICICI Bank,0.13933526333762095
+HDFC Bank,spend,SDID,IndusInd Bank,0.10162743335155351
+HDFC Bank,spend,SDID,Kotak Mahindra,0.1251371710402821
+HDFC Bank,spend,SDID,RBL Bank,0.05753145344535108
+HDFC Bank,spend,SDID,SBI Card,0.13195845575770096
+HDFC Bank,spend,SDID,Yes Bank,0.07623641755192245
+HDFC Bank,spend,Trend DiD,Axis + Citi,0.1111111111111111
+HDFC Bank,spend,Trend DiD,Bank of Baroda,0.1111111111111111
+HDFC Bank,spend,Trend DiD,HSBC,0.1111111111111111
+HDFC Bank,spend,Trend DiD,ICICI Bank,0.1111111111111111
+HDFC Bank,spend,Trend DiD,IndusInd Bank,0.1111111111111111
+HDFC Bank,spend,Trend DiD,Kotak Mahindra,0.1111111111111111
+HDFC Bank,spend,Trend DiD,RBL Bank,0.1111111111111111
+HDFC Bank,spend,Trend DiD,SBI Card,0.1111111111111111
+HDFC Bank,spend,Trend DiD,Yes Bank,0.1111111111111111
+Kotak Mahindra,cards,DiD,AU Small Finance,0.0625
+Kotak Mahindra,cards,DiD,American Express,0.0625
+Kotak Mahindra,cards,DiD,Axis + Citi,0.0625
+Kotak Mahindra,cards,DiD,Bank of Baroda,0.0625
+Kotak Mahindra,cards,DiD,Canara Bank,0.0625
+Kotak Mahindra,cards,DiD,HDFC Bank,0.0625
+Kotak Mahindra,cards,DiD,HSBC,0.0625
+Kotak Mahindra,cards,DiD,ICICI Bank,0.0625
+Kotak Mahindra,cards,DiD,IDFC First,0.0625
+Kotak Mahindra,cards,DiD,IndusInd Bank,0.0625
+Kotak Mahindra,cards,DiD,Punjab National Bank,0.0625
+Kotak Mahindra,cards,DiD,RBL Bank,0.0625
+Kotak Mahindra,cards,DiD,SBI Card,0.0625
+Kotak Mahindra,cards,DiD,Standard Chartered,0.0625
+Kotak Mahindra,cards,DiD,Union Bank,0.0625
+Kotak Mahindra,cards,DiD,Yes Bank,0.0625
+Kotak Mahindra,cards,SC,AU Small Finance,0.03772701548729895
+Kotak Mahindra,cards,SC,American Express,0.0
+Kotak Mahindra,cards,SC,Axis + Citi,0.0
+Kotak Mahindra,cards,SC,Bank of Baroda,0.0
+Kotak Mahindra,cards,SC,Canara Bank,0.10789423143032353
+Kotak Mahindra,cards,SC,HDFC Bank,4.1367466019959305e-17
+Kotak Mahindra,cards,SC,HSBC,5.473613684285851e-18
+Kotak Mahindra,cards,SC,ICICI Bank,0.0
+Kotak Mahindra,cards,SC,IDFC First,0.0
+Kotak Mahindra,cards,SC,IndusInd Bank,0.024368614409243965
+Kotak Mahindra,cards,SC,Punjab National Bank,0.027385956123691737
+Kotak Mahindra,cards,SC,RBL Bank,0.3275149142449182
+Kotak Mahindra,cards,SC,SBI Card,0.4751092683045237
+Kotak Mahindra,cards,SC,Standard Chartered,0.0
+Kotak Mahindra,cards,SC,Union Bank,2.8222347555895262e-18
+Kotak Mahindra,cards,SC,Yes Bank,0.0
+Kotak Mahindra,cards,SDID,AU Small Finance,0.05440429507231779
+Kotak Mahindra,cards,SDID,American Express,0.10530807643604889
+Kotak Mahindra,cards,SDID,Axis + Citi,0.07896584242702356
+Kotak Mahindra,cards,SDID,Bank of Baroda,0.050026407778273066
+Kotak Mahindra,cards,SDID,Canara Bank,0.08660888154536861
+Kotak Mahindra,cards,SDID,HDFC Bank,0.0795962428580254
+Kotak Mahindra,cards,SDID,HSBC,0.022201384563974497
+Kotak Mahindra,cards,SDID,ICICI Bank,0.07555207598977665
+Kotak Mahindra,cards,SDID,IDFC First,0.008390031411088204
+Kotak Mahindra,cards,SDID,IndusInd Bank,0.07403051427051358
+Kotak Mahindra,cards,SDID,Punjab National Bank,0.024766230490468853
+Kotak Mahindra,cards,SDID,RBL Bank,0.08357287170854168
+Kotak Mahindra,cards,SDID,SBI Card,0.09368702856284603
+Kotak Mahindra,cards,SDID,Standard Chartered,0.07967527318262016
+Kotak Mahindra,cards,SDID,Union Bank,0.06303508726167628
+Kotak Mahindra,cards,SDID,Yes Bank,0.02017975644143679
+Kotak Mahindra,cards,Trend DiD,AU Small Finance,0.0625
+Kotak Mahindra,cards,Trend DiD,American Express,0.0625
+Kotak Mahindra,cards,Trend DiD,Axis + Citi,0.0625
+Kotak Mahindra,cards,Trend DiD,Bank of Baroda,0.0625
+Kotak Mahindra,cards,Trend DiD,Canara Bank,0.0625
+Kotak Mahindra,cards,Trend DiD,HDFC Bank,0.0625
+Kotak Mahindra,cards,Trend DiD,HSBC,0.0625
+Kotak Mahindra,cards,Trend DiD,ICICI Bank,0.0625
+Kotak Mahindra,cards,Trend DiD,IDFC First,0.0625
+Kotak Mahindra,cards,Trend DiD,IndusInd Bank,0.0625
+Kotak Mahindra,cards,Trend DiD,Punjab National Bank,0.0625
+Kotak Mahindra,cards,Trend DiD,RBL Bank,0.0625
+Kotak Mahindra,cards,Trend DiD,SBI Card,0.0625
+Kotak Mahindra,cards,Trend DiD,Standard Chartered,0.0625
+Kotak Mahindra,cards,Trend DiD,Union Bank,0.0625
+Kotak Mahindra,cards,Trend DiD,Yes Bank,0.0625
+Kotak Mahindra,spend,DiD,AU Small Finance,0.0625
+Kotak Mahindra,spend,DiD,American Express,0.0625
+Kotak Mahindra,spend,DiD,Axis + Citi,0.0625
+Kotak Mahindra,spend,DiD,Bank of Baroda,0.0625
+Kotak Mahindra,spend,DiD,Canara Bank,0.0625
+Kotak Mahindra,spend,DiD,HDFC Bank,0.0625
+Kotak Mahindra,spend,DiD,HSBC,0.0625
+Kotak Mahindra,spend,DiD,ICICI Bank,0.0625
+Kotak Mahindra,spend,DiD,IDFC First,0.0625
+Kotak Mahindra,spend,DiD,IndusInd Bank,0.0625
+Kotak Mahindra,spend,DiD,Punjab National Bank,0.0625
+Kotak Mahindra,spend,DiD,RBL Bank,0.0625
+Kotak Mahindra,spend,DiD,SBI Card,0.0625
+Kotak Mahindra,spend,DiD,Standard Chartered,0.0625
+Kotak Mahindra,spend,DiD,Union Bank,0.0625
+Kotak Mahindra,spend,DiD,Yes Bank,0.0625
+Kotak Mahindra,spend,SC,AU Small Finance,0.1614287633024733
+Kotak Mahindra,spend,SC,American Express,0.07475408362254266
+Kotak Mahindra,spend,SC,Axis + Citi,7.155602372691919e-18
+Kotak Mahindra,spend,SC,Bank of Baroda,0.0
+Kotak Mahindra,spend,SC,Canara Bank,7.817558620971154e-18
+Kotak Mahindra,spend,SC,HDFC Bank,0.0
+Kotak Mahindra,spend,SC,HSBC,5.158722199539906e-18
+Kotak Mahindra,spend,SC,ICICI Bank,0.5526326022221083
+Kotak Mahindra,spend,SC,IDFC First,0.0873457904419681
+Kotak Mahindra,spend,SC,IndusInd Bank,0.0
+Kotak Mahindra,spend,SC,Punjab National Bank,1.8821363638751767e-17
+Kotak Mahindra,spend,SC,RBL Bank,6.415262876743175e-18
+Kotak Mahindra,spend,SC,SBI Card,1.3523596070149747e-17
+Kotak Mahindra,spend,SC,Standard Chartered,0.0
+Kotak Mahindra,spend,SC,Union Bank,0.007216821506247881
+Kotak Mahindra,spend,SC,Yes Bank,0.11662193890465959
+Kotak Mahindra,spend,SDID,AU Small Finance,0.13290729085753425
+Kotak Mahindra,spend,SDID,American Express,0.07359210889191116
+Kotak Mahindra,spend,SDID,Axis + Citi,0.059937905668274345
+Kotak Mahindra,spend,SDID,Bank of Baroda,0.06868113645157312
+Kotak Mahindra,spend,SDID,Canara Bank,0.07311691597691942
+Kotak Mahindra,spend,SDID,HDFC Bank,0.04353324654826437
+Kotak Mahindra,spend,SDID,HSBC,0.04870675483412054
+Kotak Mahindra,spend,SDID,ICICI Bank,0.10406603653049239
+Kotak Mahindra,spend,SDID,IDFC First,0.07598138668334685
+Kotak Mahindra,spend,SDID,IndusInd Bank,0.025645037532324767
+Kotak Mahindra,spend,SDID,Punjab National Bank,0.0020589034619091016
+Kotak Mahindra,spend,SDID,RBL Bank,0.05830171402014828
+Kotak Mahindra,spend,SDID,SBI Card,0.05518028863171473
+Kotak Mahindra,spend,SDID,Standard Chartered,0.00849543561544475
+Kotak Mahindra,spend,SDID,Union Bank,0.08613362851730938
+Kotak Mahindra,spend,SDID,Yes Bank,0.08366220977871264
+Kotak Mahindra,spend,Trend DiD,AU Small Finance,0.0625
+Kotak Mahindra,spend,Trend DiD,American Express,0.0625
+Kotak Mahindra,spend,Trend DiD,Axis + Citi,0.0625
+Kotak Mahindra,spend,Trend DiD,Bank of Baroda,0.0625
+Kotak Mahindra,spend,Trend DiD,Canara Bank,0.0625
+Kotak Mahindra,spend,Trend DiD,HDFC Bank,0.0625
+Kotak Mahindra,spend,Trend DiD,HSBC,0.0625
+Kotak Mahindra,spend,Trend DiD,ICICI Bank,0.0625
+Kotak Mahindra,spend,Trend DiD,IDFC First,0.0625
+Kotak Mahindra,spend,Trend DiD,IndusInd Bank,0.0625
+Kotak Mahindra,spend,Trend DiD,Punjab National Bank,0.0625
+Kotak Mahindra,spend,Trend DiD,RBL Bank,0.0625
+Kotak Mahindra,spend,Trend DiD,SBI Card,0.0625
+Kotak Mahindra,spend,Trend DiD,Standard Chartered,0.0625
+Kotak Mahindra,spend,Trend DiD,Union Bank,0.0625
+Kotak Mahindra,spend,Trend DiD,Yes Bank,0.0625
+American Express,cards,DiD,Axis + Citi,0.125
+American Express,cards,DiD,Bank of Baroda,0.125
+American Express,cards,DiD,HSBC,0.125
+American Express,cards,DiD,ICICI Bank,0.125
+American Express,cards,DiD,IndusInd Bank,0.125
+American Express,cards,DiD,Kotak Mahindra,0.125
+American Express,cards,DiD,SBI Card,0.125
+American Express,cards,DiD,Standard Chartered,0.125
+American Express,cards,SC,Axis + Citi,0.9385162814214806
+American Express,cards,SC,Bank of Baroda,6.160949432061882e-17
+American Express,cards,SC,HSBC,0.06148371857851915
+American Express,cards,SC,ICICI Bank,0.0
+American Express,cards,SC,IndusInd Bank,3.747459198371268e-17
+American Express,cards,SC,Kotak Mahindra,0.0
+American Express,cards,SC,SBI Card,2.3867502133315055e-17
+American Express,cards,SC,Standard Chartered,1.2059498255231602e-16
+American Express,cards,SDID,Axis + Citi,0.48194127968749706
+American Express,cards,SDID,Bank of Baroda,1.862150318468356e-17
+American Express,cards,SDID,HSBC,0.3232160688660565
+American Express,cards,SDID,ICICI Bank,0.0
+American Express,cards,SDID,IndusInd Bank,2.948640803400427e-17
+American Express,cards,SDID,Kotak Mahindra,0.07897289211280374
+American Express,cards,SDID,SBI Card,2.796005466305202e-17
+American Express,cards,SDID,Standard Chartered,0.11586975933364271
+American Express,cards,Trend DiD,Axis + Citi,0.125
+American Express,cards,Trend DiD,Bank of Baroda,0.125
+American Express,cards,Trend DiD,HSBC,0.125
+American Express,cards,Trend DiD,ICICI Bank,0.125
+American Express,cards,Trend DiD,IndusInd Bank,0.125
+American Express,cards,Trend DiD,Kotak Mahindra,0.125
+American Express,cards,Trend DiD,SBI Card,0.125
+American Express,cards,Trend DiD,Standard Chartered,0.125
+American Express,spend,DiD,Axis + Citi,0.14285714285714285
+American Express,spend,DiD,Bank of Baroda,0.14285714285714285
+American Express,spend,DiD,HSBC,0.14285714285714285
+American Express,spend,DiD,ICICI Bank,0.14285714285714285
+American Express,spend,DiD,IndusInd Bank,0.14285714285714285
+American Express,spend,DiD,Kotak Mahindra,0.14285714285714285
+American Express,spend,DiD,SBI Card,0.14285714285714285
+American Express,spend,SC,Axis + Citi,0.9999999999999984
+American Express,spend,SC,Bank of Baroda,0.0
+American Express,spend,SC,HSBC,5.898059818321135e-16
+American Express,spend,SC,ICICI Bank,0.0
+American Express,spend,SC,IndusInd Bank,0.0
+American Express,spend,SC,Kotak Mahindra,9.263423361716136e-16
+American Express,spend,SC,SBI Card,0.0
+American Express,spend,SDID,Axis + Citi,0.4570012156140957
+American Express,spend,SDID,Bank of Baroda,3.692165586884998e-16
+American Express,spend,SDID,HSBC,0.18261702250631778
+American Express,spend,SDID,ICICI Bank,1.0536412601928842e-16
+American Express,spend,SDID,IndusInd Bank,0.15355758979061748
+American Express,spend,SDID,Kotak Mahindra,0.19238742104932724
+American Express,spend,SDID,SBI Card,0.014436751039641404
+American Express,spend,Trend DiD,Axis + Citi,0.14285714285714285
+American Express,spend,Trend DiD,Bank of Baroda,0.14285714285714285
+American Express,spend,Trend DiD,HSBC,0.14285714285714285
+American Express,spend,Trend DiD,ICICI Bank,0.14285714285714285
+American Express,spend,Trend DiD,IndusInd Bank,0.14285714285714285
+American Express,spend,Trend DiD,Kotak Mahindra,0.14285714285714285
+American Express,spend,Trend DiD,SBI Card,0.14285714285714285

@@ -1,0 +1,157 @@
+event,outcome,bank,cards_at_ban,used,reason
+HDFC Bank,cards,AU Small Finance,26.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,American Express,1612527.0,False,Own RBI ban from May 2021
+HDFC Bank,cards,Axis + Citi,9616203.0,True,Used as comparison bank
+HDFC Bank,cards,Bank of Baroda,523479.0,True,Used as comparison bank
+HDFC Bank,cards,Bank of India,171813.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,Canara Bank,722666.0,False,Card count jumped 21% in one month before the ban
+HDFC Bank,cards,DBS India,,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,Federal Bank,,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,HSBC,865581.0,True,Used as comparison bank
+HDFC Bank,cards,ICICI Bank,9710535.0,True,Used as comparison bank
+HDFC Bank,cards,IDBI Bank,36893.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,IDFC First,41936.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,Indian Bank,104503.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,Indian Overseas Bank,60740.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,IndusInd Bank,1481934.0,True,Used as comparison bank
+HDFC Bank,cards,J&K Bank,80796.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,Kotak Mahindra,2331935.0,True,Used as comparison bank
+HDFC Bank,cards,Punjab National Bank,365275.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,RBL Bank,2858282.0,True,Used as comparison bank
+HDFC Bank,cards,SBI Card,11295428.0,True,Used as comparison bank
+HDFC Bank,cards,SBM India,,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,Slice SFB,,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,South Indian Bank,,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,Standard Chartered,1437793.0,True,Used as comparison bank
+HDFC Bank,cards,Union Bank,459156.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,cards,Yes Bank,841129.0,True,Used as comparison bank
+HDFC Bank,spend,AU Small Finance,26.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,American Express,1612527.0,False,Own RBI ban from May 2021
+HDFC Bank,spend,Axis + Citi,9616203.0,True,Used as comparison bank
+HDFC Bank,spend,Bank of Baroda,523479.0,True,Used as comparison bank
+HDFC Bank,spend,Bank of India,171813.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,Canara Bank,722666.0,False,Card count jumped 21% in one month before the ban
+HDFC Bank,spend,DBS India,,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,Federal Bank,,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,HSBC,865581.0,True,Used as comparison bank
+HDFC Bank,spend,ICICI Bank,9710535.0,True,Used as comparison bank
+HDFC Bank,spend,IDBI Bank,36893.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,IDFC First,41936.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,Indian Bank,104503.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,Indian Overseas Bank,60740.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,IndusInd Bank,1481934.0,True,Used as comparison bank
+HDFC Bank,spend,J&K Bank,80796.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,Kotak Mahindra,2331935.0,True,Used as comparison bank
+HDFC Bank,spend,Punjab National Bank,365275.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,RBL Bank,2858282.0,True,Used as comparison bank
+HDFC Bank,spend,SBI Card,11295428.0,True,Used as comparison bank
+HDFC Bank,spend,SBM India,,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,Slice SFB,,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,South Indian Bank,,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,Standard Chartered,1437793.0,False,Missing data in the window
+HDFC Bank,spend,Union Bank,459156.0,False,Under 5 lakh cards when the ban began
+HDFC Bank,spend,Yes Bank,841129.0,True,Used as comparison bank
+Kotak Mahindra,cards,AU Small Finance,976536.0,True,Used as comparison bank
+Kotak Mahindra,cards,American Express,1354029.0,True,Used as comparison bank
+Kotak Mahindra,cards,Axis + Citi,14425571.0,True,Used as comparison bank
+Kotak Mahindra,cards,Bank of Baroda,2553872.0,True,Used as comparison bank
+Kotak Mahindra,cards,Bank of India,75738.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,cards,Canara Bank,864054.0,True,Used as comparison bank
+Kotak Mahindra,cards,DBS India,555259.0,False,Card count jumped 23% in one month before the ban
+Kotak Mahindra,cards,Federal Bank,969871.0,False,"RBI stopped its co-brand cards, Mar 2024"
+Kotak Mahindra,cards,HDFC Bank,20822152.0,True,Used as comparison bank
+Kotak Mahindra,cards,HSBC,666161.0,True,Used as comparison bank
+Kotak Mahindra,cards,ICICI Bank,17008241.0,True,Used as comparison bank
+Kotak Mahindra,cards,IDBI Bank,35257.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,cards,IDFC First,2654208.0,True,Used as comparison bank
+Kotak Mahindra,cards,Indian Bank,222890.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,cards,Indian Overseas Bank,82752.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,cards,IndusInd Bank,2936739.0,True,Used as comparison bank
+Kotak Mahindra,cards,J&K Bank,118333.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,cards,Punjab National Bank,529200.0,True,Used as comparison bank
+Kotak Mahindra,cards,RBL Bank,5214593.0,True,Used as comparison bank
+Kotak Mahindra,cards,SBI Card,19003597.0,True,Used as comparison bank
+Kotak Mahindra,cards,SBM India,934735.0,False,Card count jumped 43% in one month before the ban
+Kotak Mahindra,cards,Slice SFB,,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,cards,South Indian Bank,403742.0,False,"RBI stopped its co-brand cards, Mar 2024"
+Kotak Mahindra,cards,Standard Chartered,1025619.0,True,Used as comparison bank
+Kotak Mahindra,cards,Union Bank,789716.0,True,Used as comparison bank
+Kotak Mahindra,cards,Yes Bank,2111216.0,True,Used as comparison bank
+Kotak Mahindra,spend,AU Small Finance,976536.0,True,Used as comparison bank
+Kotak Mahindra,spend,American Express,1354029.0,True,Used as comparison bank
+Kotak Mahindra,spend,Axis + Citi,14425571.0,True,Used as comparison bank
+Kotak Mahindra,spend,Bank of Baroda,2553872.0,True,Used as comparison bank
+Kotak Mahindra,spend,Bank of India,75738.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,spend,Canara Bank,864054.0,True,Used as comparison bank
+Kotak Mahindra,spend,DBS India,555259.0,False,Card count jumped 23% in one month before the ban
+Kotak Mahindra,spend,Federal Bank,969871.0,False,"RBI stopped its co-brand cards, Mar 2024"
+Kotak Mahindra,spend,HDFC Bank,20822152.0,True,Used as comparison bank
+Kotak Mahindra,spend,HSBC,666161.0,True,Used as comparison bank
+Kotak Mahindra,spend,ICICI Bank,17008241.0,True,Used as comparison bank
+Kotak Mahindra,spend,IDBI Bank,35257.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,spend,IDFC First,2654208.0,True,Used as comparison bank
+Kotak Mahindra,spend,Indian Bank,222890.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,spend,Indian Overseas Bank,82752.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,spend,IndusInd Bank,2936739.0,True,Used as comparison bank
+Kotak Mahindra,spend,J&K Bank,118333.0,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,spend,Punjab National Bank,529200.0,True,Used as comparison bank
+Kotak Mahindra,spend,RBL Bank,5214593.0,True,Used as comparison bank
+Kotak Mahindra,spend,SBI Card,19003597.0,True,Used as comparison bank
+Kotak Mahindra,spend,SBM India,934735.0,False,Card count jumped 43% in one month before the ban
+Kotak Mahindra,spend,Slice SFB,,False,Under 5 lakh cards when the ban began
+Kotak Mahindra,spend,South Indian Bank,403742.0,False,"RBI stopped its co-brand cards, Mar 2024"
+Kotak Mahindra,spend,Standard Chartered,1025619.0,True,Used as comparison bank
+Kotak Mahindra,spend,Union Bank,789716.0,True,Used as comparison bank
+Kotak Mahindra,spend,Yes Bank,2111216.0,True,Used as comparison bank
+American Express,cards,AU Small Finance,12625.0,False,Under 5 lakh cards when the ban began
+American Express,cards,Axis + Citi,9823798.0,True,Used as comparison bank
+American Express,cards,Bank of Baroda,613316.0,True,Used as comparison bank
+American Express,cards,Bank of India,168232.0,False,Under 5 lakh cards when the ban began
+American Express,cards,Canara Bank,770790.0,False,Card count jumped 21% in one month before the ban
+American Express,cards,DBS India,,False,Under 5 lakh cards when the ban began
+American Express,cards,Federal Bank,,False,Under 5 lakh cards when the ban began
+American Express,cards,HDFC Bank,14919419.0,False,Own RBI ban Dec 2020 - Aug 2021
+American Express,cards,HSBC,857437.0,True,Used as comparison bank
+American Express,cards,ICICI Bank,10726990.0,True,Used as comparison bank
+American Express,cards,IDBI Bank,37622.0,False,Under 5 lakh cards when the ban began
+American Express,cards,IDFC First,294775.0,False,Under 5 lakh cards when the ban began
+American Express,cards,Indian Bank,133736.0,False,Under 5 lakh cards when the ban began
+American Express,cards,Indian Overseas Bank,61133.0,False,Under 5 lakh cards when the ban began
+American Express,cards,IndusInd Bank,1547554.0,True,Used as comparison bank
+American Express,cards,J&K Bank,85324.0,False,Under 5 lakh cards when the ban began
+American Express,cards,Kotak Mahindra,2306505.0,True,Used as comparison bank
+American Express,cards,Punjab National Bank,309234.0,False,Under 5 lakh cards when the ban began
+American Express,cards,RBL Bank,3005473.0,False,Mastercard-only issuer; Mastercard ban from Jul 2021
+American Express,cards,SBI Card,11927267.0,True,Used as comparison bank
+American Express,cards,SBM India,122605.0,False,Under 5 lakh cards when the ban began
+American Express,cards,Slice SFB,,False,Under 5 lakh cards when the ban began
+American Express,cards,South Indian Bank,,False,Under 5 lakh cards when the ban began
+American Express,cards,Standard Chartered,1473401.0,True,Used as comparison bank
+American Express,cards,Union Bank,469195.0,False,Under 5 lakh cards when the ban began
+American Express,cards,Yes Bank,963196.0,False,Mastercard-only issuer; Mastercard ban from Jul 2021
+American Express,spend,AU Small Finance,12625.0,False,Under 5 lakh cards when the ban began
+American Express,spend,Axis + Citi,9823798.0,True,Used as comparison bank
+American Express,spend,Bank of Baroda,613316.0,True,Used as comparison bank
+American Express,spend,Bank of India,168232.0,False,Under 5 lakh cards when the ban began
+American Express,spend,Canara Bank,770790.0,False,Card count jumped 21% in one month before the ban
+American Express,spend,DBS India,,False,Under 5 lakh cards when the ban began
+American Express,spend,Federal Bank,,False,Under 5 lakh cards when the ban began
+American Express,spend,HDFC Bank,14919419.0,False,Own RBI ban Dec 2020 - Aug 2021
+American Express,spend,HSBC,857437.0,True,Used as comparison bank
+American Express,spend,ICICI Bank,10726990.0,True,Used as comparison bank
+American Express,spend,IDBI Bank,37622.0,False,Under 5 lakh cards when the ban began
+American Express,spend,IDFC First,294775.0,False,Under 5 lakh cards when the ban began
+American Express,spend,Indian Bank,133736.0,False,Under 5 lakh cards when the ban began
+American Express,spend,Indian Overseas Bank,61133.0,False,Under 5 lakh cards when the ban began
+American Express,spend,IndusInd Bank,1547554.0,True,Used as comparison bank
+American Express,spend,J&K Bank,85324.0,False,Under 5 lakh cards when the ban began
+American Express,spend,Kotak Mahindra,2306505.0,True,Used as comparison bank
+American Express,spend,Punjab National Bank,309234.0,False,Under 5 lakh cards when the ban began
+American Express,spend,RBL Bank,3005473.0,False,Mastercard-only issuer; Mastercard ban from Jul 2021
+American Express,spend,SBI Card,11927267.0,True,Used as comparison bank
+American Express,spend,SBM India,122605.0,False,Under 5 lakh cards when the ban began
+American Express,spend,Slice SFB,,False,Under 5 lakh cards when the ban began
+American Express,spend,South Indian Bank,,False,Under 5 lakh cards when the ban began
+American Express,spend,Standard Chartered,1473401.0,False,Missing data in the window
+American Express,spend,Union Bank,469195.0,False,Under 5 lakh cards when the ban began
+American Express,spend,Yes Bank,963196.0,False,Mastercard-only issuer; Mastercard ban from Jul 2021

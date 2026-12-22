@@ -1,0 +1,93 @@
+event,outcome,method,check,effect_pct,n_donors
+HDFC Bank,cards,SDID,Main estimate,-6.3585201769020046,10
+HDFC Bank,cards,SDID,Drop the biggest rivals,-5.149731517592682,7
+HDFC Bank,cards,SDID,Leave out Axis + Citi,-6.042410117380259,9
+HDFC Bank,cards,SDID,Leave out Bank of Baroda,-6.1880300570808515,9
+HDFC Bank,cards,SDID,Leave out HSBC,-6.962762521262567,9
+HDFC Bank,cards,SDID,Leave out ICICI Bank,-5.7725351883790355,9
+HDFC Bank,cards,SDID,Leave out IndusInd Bank,-6.449178967189361,9
+HDFC Bank,cards,SDID,Leave out Kotak Mahindra,-6.368582813849988,9
+HDFC Bank,cards,SDID,Leave out RBL Bank,-6.433592370771867,9
+HDFC Bank,cards,SDID,Leave out SBI Card,-6.339642156090286,9
+HDFC Bank,cards,SDID,Leave out Standard Chartered,-4.855145805044669,9
+HDFC Bank,cards,SDID,Leave out Yes Bank,-6.407919207292512,9
+HDFC Bank,cards,SDID,Shorter pre-period (12 months),-10.897968373181543,10
+HDFC Bank,cards,SDID,Only banks above 10 lakh cards,-6.986755322364324,7
+HDFC Bank,spend,SDID,Main estimate,-8.835279239210013,9
+HDFC Bank,spend,SDID,Drop the biggest rivals,-11.07496520457456,6
+HDFC Bank,spend,SDID,Leave out Axis + Citi,-10.017681194874871,8
+HDFC Bank,spend,SDID,Leave out Bank of Baroda,-6.623677115230098,8
+HDFC Bank,spend,SDID,Leave out HSBC,-9.340289872643714,8
+HDFC Bank,spend,SDID,Leave out ICICI Bank,-6.69426513687813,8
+HDFC Bank,spend,SDID,Leave out IndusInd Bank,-8.855032892377256,8
+HDFC Bank,spend,SDID,Leave out Kotak Mahindra,-9.706058385683935,8
+HDFC Bank,spend,SDID,Leave out RBL Bank,-9.283628849752812,8
+HDFC Bank,spend,SDID,Leave out SBI Card,-13.178269256694964,8
+HDFC Bank,spend,SDID,Leave out Yes Bank,-8.092595742680809,8
+HDFC Bank,spend,SDID,Shorter pre-period (12 months),-9.673704845583908,10
+HDFC Bank,spend,SDID,Only banks above 10 lakh cards,-6.175698924066997,6
+Kotak Mahindra,cards,SDID,Main estimate,-19.21807756159003,16
+Kotak Mahindra,cards,SDID,Drop the biggest rivals,-17.890427350016235,12
+Kotak Mahindra,cards,SDID,Leave out AU Small Finance,-19.19789304369075,15
+Kotak Mahindra,cards,SDID,Leave out American Express,-18.485155086649463,15
+Kotak Mahindra,cards,SDID,Leave out Axis + Citi,-19.312317649399258,15
+Kotak Mahindra,cards,SDID,Leave out Bank of Baroda,-18.96289392761199,15
+Kotak Mahindra,cards,SDID,Leave out Canara Bank,-17.652567146399,15
+Kotak Mahindra,cards,SDID,Leave out HDFC Bank,-18.785318795296245,15
+Kotak Mahindra,cards,SDID,Leave out HSBC,-18.72658804392664,15
+Kotak Mahindra,cards,SDID,Leave out ICICI Bank,-19.025484337152886,15
+Kotak Mahindra,cards,SDID,Leave out IDFC First,-19.13281896725082,15
+Kotak Mahindra,cards,SDID,Leave out IndusInd Bank,-19.134042050933097,15
+Kotak Mahindra,cards,SDID,Leave out Punjab National Bank,-19.26034961910088,15
+Kotak Mahindra,cards,SDID,Leave out RBL Bank,-19.86082395864417,15
+Kotak Mahindra,cards,SDID,Leave out SBI Card,-18.749929979234558,15
+Kotak Mahindra,cards,SDID,Leave out Standard Chartered,-20.48269721548256,15
+Kotak Mahindra,cards,SDID,Leave out Union Bank,-21.764964836573462,15
+Kotak Mahindra,cards,SDID,Leave out Yes Bank,-19.313774543990505,15
+Kotak Mahindra,cards,SDID,Shorter pre-period (12 months),-17.57549465501035,18
+Kotak Mahindra,cards,SDID,Only banks above 10 lakh cards,-22.78183055525854,11
+Kotak Mahindra,cards,SDID,Count April 2024 as treated,-20.061336653787265,16
+Kotak Mahindra,spend,SDID,Main estimate,-10.301067035599642,16
+Kotak Mahindra,spend,SDID,Drop the biggest rivals,-10.481892362075818,12
+Kotak Mahindra,spend,SDID,Leave out AU Small Finance,-13.493238108092942,15
+Kotak Mahindra,spend,SDID,Leave out American Express,-9.891257572448387,15
+Kotak Mahindra,spend,SDID,Leave out Axis + Citi,-10.396123541116452,15
+Kotak Mahindra,spend,SDID,Leave out Bank of Baroda,-9.627182479200446,15
+Kotak Mahindra,spend,SDID,Leave out Canara Bank,-10.069051689781139,15
+Kotak Mahindra,spend,SDID,Leave out HDFC Bank,-10.309895450536233,15
+Kotak Mahindra,spend,SDID,Leave out HSBC,-8.963239951035773,15
+Kotak Mahindra,spend,SDID,Leave out ICICI Bank,-10.106267192131291,15
+Kotak Mahindra,spend,SDID,Leave out IDFC First,-9.798004757939015,15
+Kotak Mahindra,spend,SDID,Leave out IndusInd Bank,-10.40246622022133,15
+Kotak Mahindra,spend,SDID,Leave out Punjab National Bank,-10.337994047469456,15
+Kotak Mahindra,spend,SDID,Leave out RBL Bank,-11.100499442716316,15
+Kotak Mahindra,spend,SDID,Leave out SBI Card,-10.33957302884807,15
+Kotak Mahindra,spend,SDID,Leave out Standard Chartered,-9.901689368561373,15
+Kotak Mahindra,spend,SDID,Leave out Union Bank,-11.538235513939876,15
+Kotak Mahindra,spend,SDID,Leave out Yes Bank,-10.043266030366304,15
+Kotak Mahindra,spend,SDID,Shorter pre-period (12 months),-12.124039350270376,18
+Kotak Mahindra,spend,SDID,Only banks above 10 lakh cards,-14.417901608090556,11
+Kotak Mahindra,spend,SDID,Count April 2024 as treated,-8.885981037496993,16
+American Express,cards,Trend DiD,Main estimate,-27.304459653486134,8
+American Express,cards,Trend DiD,Drop the biggest rivals,-28.050586567226354,5
+American Express,cards,Trend DiD,Leave out Axis + Citi,-26.288021701568788,7
+American Express,cards,Trend DiD,Leave out Bank of Baroda,-23.937174307120134,7
+American Express,cards,Trend DiD,Leave out HSBC,-30.759738729247488,7
+American Express,cards,Trend DiD,Leave out ICICI Bank,-27.940313566172236,7
+American Express,cards,Trend DiD,Leave out IndusInd Bank,-28.68419385007053,7
+American Express,cards,Trend DiD,Leave out Kotak Mahindra,-24.081670374919774,7
+American Express,cards,Trend DiD,Leave out SBI Card,-28.20527988308722,7
+American Express,cards,Trend DiD,Leave out Standard Chartered,-28.274164266247293,7
+American Express,cards,Trend DiD,Shorter pre-period (12 months),-8.933733381179342,8
+American Express,cards,Trend DiD,Only banks above 10 lakh cards,-27.593761471998825,6
+American Express,spend,SDID,Main estimate,-7.91035112197892,7
+American Express,spend,SDID,Drop the biggest rivals,-12.13180394164194,4
+American Express,spend,SDID,Leave out Axis + Citi,-11.064654752813485,6
+American Express,spend,SDID,Leave out Bank of Baroda,-9.551968837871916,6
+American Express,spend,SDID,Leave out HSBC,-14.934068506827813,6
+American Express,spend,SDID,Leave out ICICI Bank,-9.615224719804106,6
+American Express,spend,SDID,Leave out IndusInd Bank,-3.266182099998005,6
+American Express,spend,SDID,Leave out Kotak Mahindra,-4.993343453317212,6
+American Express,spend,SDID,Leave out SBI Card,-7.644066724923027,6
+American Express,spend,SDID,Shorter pre-period (12 months),-12.467485329371197,8
+American Express,spend,SDID,Only banks above 10 lakh cards,-15.873878414955788,5
